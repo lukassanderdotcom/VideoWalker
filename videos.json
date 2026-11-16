@@ -1,6 +1,6 @@
 {
   "version": "1.2.9",
-  "showDebugToggle": false,
+  "showDebugToggle": true,
   "impressum": {
     "en": "<p>Konzept und Video: Lukas Sander<p>\nMedienarchitektur: Martin Fröhlich<p>\nSound: Christian Berkes<p>\nKontakt: mail@lukassander.com<p>\n</p>",
     "de": "<p>Concept and Video: Lukas Sander<p>\nMedia Architecture: Martin Fröhlich<p>\nSound: Christian Berkes</p>\nContact: mail@lukassander.com<p>\n<p>"
