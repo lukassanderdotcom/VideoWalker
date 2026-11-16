@@ -148,6 +148,26 @@
         "volume": 1,
         "loop": true,
         "edgeVolume": 0.2
+      },
+      {
+        "name": "Nord 1",
+        "url": "audio/station1.mp3",
+        "latitude": 47.4338406,
+        "longitude": 8.5599926,
+        "radius": 60,
+        "centerVolume": 1,
+        "edgeVolume": 0.1,
+        "loop": true
+      },
+      {
+        "name": "Nord 2",
+        "url": "audio/station2.mp3",
+        "latitude": 47.4340153,
+        "longitude": 8.5611561,
+        "radius": 60,
+        "centerVolume": 1,
+        "edgeVolume": 0.1,
+        "loop": true
       }
     ]
   },
