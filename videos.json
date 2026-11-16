@@ -152,8 +152,8 @@
       {
         "name": "Nord 1",
         "url": "audio/station1.mp3",
-        "latitude": 47.4338406,
-        "longitude": 8.5599926,
+        "latitude": 47.4338439,
+        "longitude": 8.5600204,
         "radius": 60,
         "centerVolume": 1,
         "edgeVolume": 0.1,
@@ -162,8 +162,8 @@
       {
         "name": "Nord 2",
         "url": "audio/station2.mp3",
-        "latitude": 47.4340153,
-        "longitude": 8.5611561,
+        "latitude": 47.4339996,
+        "longitude": 8.5611349,
         "radius": 60,
         "centerVolume": 1,
         "edgeVolume": 0.1,
